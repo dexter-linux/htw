@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Hope Tracy Wangari</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+</head>
+<body>
+    <audio id="bg-music" src="music.mp3" loop preload="auto"></audio>
+
+    <div id="overlay" onclick="startExperience()">
+        <div class="overlay-content">
+            <h1>Hope Tracy Wangari</h1>
+            <p>Click to Begin</p>
+        </div>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <main class="content-wrapper" id="main-content">
+        <header class="hero">
+            <h1 class="brand">ROTHSCHILD</h1>
+            <p class="subtitle">After forensic examination of the relationship circumstances.</p>
+        </header>
+
+        <section class="media-layout">
+            <div class="main-stage">
+                <video id="main-video" src="1.mp4" muted loop class="central-video"></video>
+            </div>
+            <div class="floating-memories">
+                <img src="1.png" alt="Hope 1" class="side-img float-1">
+                <img src="2.png" alt="Hope 2" class="side-img float-2">
+            </div>
+        </section>
+
+        <section class="poetry-section">
+            <p class="verse">The architectonics of love clearly show. If crazy ever becomes an olympic event you should go.</p>
+            <div class="ampersand">&</div>
+            <p class="verse">If you were a pure bolt of fire cutting the skies I'd touch you risking my life not because I am brave and strong, but because I'm fascinated by what the outcome would be.</p>
+        </section>
+
+        <section class="mosaic-grid">
+            <img src="3.png" alt="Hope 3">
+            <img src="4.png" alt="Hope 4">
+        </section>
+
+        <section class="lyrics-accent">
+            <p>Everytime I'm reachin' out to you, I start to sink<br>
+            <span>I may be drowning with desire from your sweet, sweet touch</span></p>
+        </section>
+
+        <section class="valentine-box">
+            <p class="wit">You are far too smart to succumb to flattery,<br>
+            <strong>definitely as interesting as a swiss army knife!!</strong></p>
+            <h2 class="question">Hope Tracy Wangari, would you be my chocolate fix on Valentine's?</h2>
+            <button class="yes-btn" onclick="celebrate()">Yes, I will.</button>
+        </section>
+    </main>
+
+    <script src="sketch.js"></script>
+    <script>
+        function startExperience() {
+            const song = document.getElementById('bg-music');
+            song.play();
+            const video = document.getElementById('main-video');
+            video.muted = false;
+            video.play();
+            document.getElementById('overlay').style.opacity = '0';
+            setTimeout(() => {
+                document.getElementById('overlay').style.display = 'none';
+                document.getElementById('main-content').style.opacity = '1';
+            }, 1000);
+        }
+        function celebrate() {
+            alert("The best outcome possible! ❤️ Happy Valentine's, Hope Tracy Wangari!");
+        }
+    </script>
+</body>
+</html>
